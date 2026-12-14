@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════
    ATLAS — Maps & Letterpress, Berlin
    Find your way on paper · parchment, ink navy, rust
-   Ibarra Real Nova (display serif) + Familjen Grotesk (body)
+   Ibarra Real Nova (display serif) + Albert Sans (body)
    ═══════════════════════════════════════════════════════════ */
 
 :root {
@@ -17,7 +17,7 @@
   --line: rgba(42, 37, 28, 0.15);
   --line-light: rgba(237, 227, 206, 0.18);
   --font-display: 'Ibarra Real Nova', Georgia, serif;
-  --font-body: 'Familjen Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Albert Sans', 'Segoe UI', sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -39,7 +39,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.12; }
 
-h1 em, h2 em { font-style: italic; color: var(--rust); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--rust); color: var(--parch); }
 
@@ -105,11 +105,10 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--rust);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -126,7 +125,6 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   padding: 0.3rem 0;
   position: relative;
@@ -208,7 +206,6 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -258,7 +255,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(20, 28, 48, 0.93) 0%, rgba(20, 28, 48, 0.4) 55%, rgba(20, 28, 48, 0.52) 100%);
+  background: rgba(20,28,48,0.78);
 }
 
 .hero-content {
@@ -270,9 +267,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--rust);
   margin-bottom: 1.1rem;
   font-weight: 700;
@@ -311,10 +307,9 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 }
 
 .card-label {
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--rust);
 }
 
@@ -384,10 +379,9 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .dmeta {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--navy);
 }
 
@@ -414,7 +408,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .map-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
 
-.map-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s; }
+.map-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 300ms; }
 
 .map-card:hover .map-img img { transform: scale(1.05); }
 
@@ -440,10 +434,9 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .mmeta {
   display: block;
   margin: 0 1.6rem;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--rust);
 }
 
@@ -508,7 +501,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 }
 
 .pf span:last-child {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: rgba(237, 227, 206, 0.7);
 }
 
@@ -542,8 +535,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--parch-dim), var(--parch));
+  background: var(--parch-dim);
 }
 
 .page-hero h1 {
@@ -553,8 +545,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .page-hero .lede { color: var(--ink-soft); max-width: 52ch; }
 
-.page-hero-press { background: linear-gradient(180deg, #D8D2C2, var(--parch)); }
-.page-hero-contact { background: linear-gradient(180deg, #DCCFC0, var(--parch)); }
+.page-hero-press { background: rgba(216,210,194,0.78); }
+.page-hero-contact { background: rgba(220,207,192,0.78); }
 
 /* ── Collection (maps page) ── */
 
@@ -572,16 +564,15 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .mrow-img { overflow: hidden; }
 
-.mrow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.mrow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .mrow:hover .mrow-img img { transform: scale(1.04); }
 
 .mrow-tag {
   display: inline-block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--parch);
   background: var(--navy);
   padding: 0.35rem 0.8rem;
@@ -608,9 +599,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   color: var(--ink);
   display: inline-block;
   min-width: 110px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 
 @media (max-width: 860px) { .mrow { grid-template-columns: 1fr; gap: 1.6rem; } }
@@ -652,16 +642,15 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .psrow-img { overflow: hidden; }
 
-.psrow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 0.7s; }
+.psrow-img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; transition: transform 300ms; }
 
 .psrow:hover .psrow-img img { transform: scale(1.04); }
 
 .ps-tag {
   display: inline-block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--parch);
   background: var(--rust);
   padding: 0.35rem 0.8rem;
@@ -688,9 +677,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
   color: var(--ink);
   display: inline-block;
   min-width: 130px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 
 @media (max-width: 860px) { .psrow { grid-template-columns: 1fr; gap: 1.6rem; } }
@@ -749,9 +737,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--rust);
   font-weight: 700;
 }
@@ -771,7 +758,7 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--rust);
 }
 
@@ -804,8 +791,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -840,9 +827,8 @@ h1 em, h2 em { font-style: italic; color: var(--rust); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--rust);
   margin-bottom: 1rem;
   font-weight: 700;
